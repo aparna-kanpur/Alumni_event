@@ -1,0 +1,1840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>NATS National Apprenticeship Training Event 2026</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+.hero{
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('C:\xampp\htdocs\formsample\img1.png');
+background-size:cover;
+background-position:center;
+height:100vh;
+color:white;
+display:flex;
+align-items:center;
+text-align:center;
+}
+
+.navbar{
+background:#002147 !important;
+}
+
+.nav-title{
+font-family:'Great Vibes', cursive;
+font-size:8vw;
+font-weight:normal;
+
+background: linear-gradient(90deg,#ffcc00,#ff5e62,#00e6ff,#7b5cff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+text-shadow:0 0 25px rgba(255,255,255,0.4);
+}
+@keyframes glow{
+0%{text-shadow:0 0 10px #ffcc00;}
+100%{text-shadow:0 0 25px #00e6ff;}
+}
+
+.section-padding{
+padding:80px 0;
+}
+
+.blink-text{
+font-size:60px;
+font-weight:bold;
+animation: blinkColor 1.5s infinite;
+}
+
+@keyframes blinkColor{
+0%{color:#ffcc00;}
+50%{color:#00e6ff;}
+100%{color:#ffcc00;}
+}
+.top-header{
+background:white;
+padding:10px 0;
+border-bottom:1px solid #ddd;
+}
+
+.gov-logo{
+width:60px;
+}
+
+.custom-navbar{
+background:#1f2f6b;
+}
+
+.custom-navbar .nav-link{
+color:white !important;
+font-weight:600;
+margin:0 10px;
+}
+
+.register-btn{
+background:#f5c542;
+color:black;
+font-weight:600;
+padding:8px 20px;
+border-radius:8px;
+}
+.register-btn:hover{
+  background:white;
+  color:black;
+  border:1px solid #f5c542;
+}
+.poster-banner{
+    background:
+        linear-gradient(rgba(20, 15, 60, 0.55), rgba(20, 15, 60, 0.55)),
+        url('img1.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.poster-overlay{
+    width: 100%;
+    padding: 80px 0;
+}
+
+.poster-tag{
+    display: inline-block;
+    background: linear-gradient(90deg, #ff6a4d, #b000b5);
+    color: white;
+    font-weight: 700;
+    padding: 12px 20px;
+    font-size: 18px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.poster-title{
+    font-size: 64px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.poster-title span{
+    color: #ffd54a;
+    text-shadow: 0 0 15px rgba(255, 213, 74, 0.35);
+}
+
+.poster-subtitle{
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.poster-date{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.poster-btn{
+    background: #f5c542;
+    color: #000;
+    font-weight: 700;
+    padding: 12px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.poster-btn:hover{
+    background: #e3b632;
+    color: #000;
+}
+
+.poster-logo{
+    max-width: 320px;
+    width: 100%;
+    height: auto;
+    margin-left:60px;
+}
+
+@media (max-width: 768px){
+    .poster-title{
+        font-size: 42px;
+    }
+
+    .poster-subtitle{
+        font-size: 20px;
+    }
+
+    .poster-date{
+        font-size: 16px;
+    }
+
+    .poster-logo{
+        margin-top: 30px;
+        max-width: 220px;
+    }
+}
+.hero{
+position:relative;
+}
+
+.poster-logo{
+width:260px;        /* logo ka size */
+height:260px;
+border-radius:50%;  /* perfect circle */
+object-fit:cover;   /* extra image cut ho jayegi */
+display:block;
+margin:auto;
+border:6px solid #f5c542;
+box-shadow:0 0 30px rgba(255,200,0,0.6);
+}
+.countdown-section{
+    background: linear-gradient(135deg, #0b1d63, #1f2f6b, #2d4bb3);
+    padding: 70px 20px;
+    text-align: center;
+     margin-top: 60px;
+}
+
+.countdown-container{
+    max-width: 1100px;
+    margin: auto;
+}
+
+.countdown-mini-title{
+    color: #f5c542;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.countdown-container h2{
+    color: #fff;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+.countdown-box{
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.time-card{
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.15);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 20px;
+    padding: 30px 20px;
+    min-width: 180px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.20);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.time-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(0,0,0,0.28);
+}
+
+.time-card span{
+    display: block;
+    font-size: 64px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+.time-card p{
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #f5c542;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px){
+    .countdown-container h2{
+        font-size: 28px;
+    }
+
+    .time-card{
+        min-width: 140px;
+        padding: 22px 14px;
+    }
+
+    .time-card span{
+        font-size: 42px;
+    }
+
+    .time-card p{
+        font-size: 14px;
+    }
+}
+.header-logos{
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+.logo-left img,
+.logo-center img,
+.logo-right img{
+height:70px;
+}
+
+.logo-center{
+text-align:center;
+flex:1;
+height:65px;        /* same base size */
+transform:scale(1.5);
+transform-origin:center;
+}
+
+.logo-left{
+flex:1;
+}
+
+.logo-right{
+flex:1;
+text-align:right;
+}
+#about .card{
+border-radius:16px;
+transition:0.3s;
+}
+
+#about .card:hover{
+transform:translateY(-6px);
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+.about-event-header{
+text-align:center;
+max-width:900px;
+margin:auto;
+margin-bottom:60px;
+}
+
+.about-tag{
+display:inline-block;
+background:#f5c542;
+color:#000;
+font-weight:700;
+padding:6px 16px;
+border-radius:20px;
+font-size:14px;
+letter-spacing:1px;
+margin-bottom:15px;
+}
+
+.about-title{
+font-size:42px;
+font-weight:800;
+color:#1f2f6b;
+margin-bottom:10px;
+}
+
+.about-divider{
+width:80px;
+height:4px;
+background:#f5c542;
+margin:15px auto 25px auto;
+border-radius:10px;
+}
+
+.about-description{
+font-size:18px;
+line-height:1.8;
+color:#444;
+text-align:center;
+}
+.premium-event-section{
+    background:
+        radial-gradient(circle at top left, rgba(245,197,66,0.12), transparent 28%),
+        radial-gradient(circle at top right, rgba(31,47,107,0.14), transparent 32%),
+        linear-gradient(180deg, #f7f9ff, #eef2ff);
+    position: relative;
+    overflow: hidden;
+}
+
+.premium-event-header{
+    max-width: 850px;
+    margin: auto;
+}
+
+.premium-event-tag{
+    display: inline-block;
+    background: linear-gradient(90deg, #f5c542, #ffd86b);
+    color: #111;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 8px 18px;
+    border-radius: 30px;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+    box-shadow: 0 8px 20px rgba(245,197,66,0.25);
+}
+
+.premium-event-title{
+    font-size: 46px;
+    font-weight: 800;
+    color: #1f2f6b;
+    margin-bottom: 14px;
+}
+
+.premium-event-subtitle{
+    color: #5b6178;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 760px;
+    margin: auto;
+}
+
+.premium-event-card{
+    background: rgba(255,255,255,0.72);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.55);
+    border-radius: 24px;
+    padding: 32px 24px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 14px 35px rgba(31,47,107,0.08);
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.premium-event-card::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 6px;
+    height: 100%;
+    background: linear-gradient(180deg, #f5c542, #1f2f6b);
+    border-radius: 24px 0 0 24px;
+}
+
+.premium-event-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(31,47,107,0.14);
+}
+
+.premium-icon-wrap{
+    width: 74px;
+    height: 74px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1f2f6b, #3b57d1);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    box-shadow: 0 10px 25px rgba(31,47,107,0.22);
+}
+
+.premium-event-card h5{
+    font-size: 22px;
+    font-weight: 800;
+    color: #1f2f6b;
+    margin-bottom: 12px;
+}
+
+.premium-event-card p{
+    margin: 0;
+    color: #495057;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.premium-highlight-card{
+    background: linear-gradient(135deg, #1f2f6b, #2f49b2);
+    border: none;
+    box-shadow: 0 18px 40px rgba(31,47,107,0.22);
+}
+
+.premium-highlight-card::before{
+    background: linear-gradient(180deg, #ffd86b, #f5c542);
+}
+
+.premium-highlight-card h5,
+.premium-highlight-card p{
+    color: #fff;
+}
+
+.highlight-icon{
+    background: linear-gradient(135deg, #ffd86b, #f5c542);
+    color: #111;
+    box-shadow: none;
+}
+
+.highlight-points{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 18px;
+}
+
+.highlight-points span{
+    background: rgba(255,255,255,0.12);
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid rgba(255,255,255,0.14);
+}
+
+@media (max-width: 768px){
+    .premium-event-title{
+        font-size: 32px;
+    }
+
+    .premium-event-subtitle{
+        font-size: 16px;
+    }
+
+    .premium-event-card{
+        padding: 26px 18px;
+    }
+
+    .premium-event-card h5{
+        font-size: 20px;
+    }
+}
+.contact-section{
+background: linear-gradient(135deg,#0f172a,#1e293b);
+padding:80px 0;
+color:white;
+}
+
+.contact-title{
+font-size:42px;
+font-weight:800;
+}
+
+.contact-divider{
+width:80px;
+height:4px;
+background:#f5c542;
+margin:15px auto;
+border-radius:10px;
+}
+
+.contact-subtitle{
+color:#cbd5e1;
+}
+
+.contact-card{
+background:rgba(255,255,255,0.05);
+padding:20px 15px;
+border-radius:15px;
+text-align:center;
+transition:0.3s;
+border:1px solid rgba(255,255,255,0.1);
+max-height:200px;   /* box chota */
+}
+
+.contact-card:hover{
+transform:translateY(-8px);
+background:rgba(255,255,255,0.08);
+box-shadow:0 15px 40px rgba(0,0,0,0.4);
+}
+
+.contact-card i{
+font-size:34px;
+color:#f5c542;
+margin-bottom:15px;
+}
+
+.contact-card h5{
+font-weight:700;
+margin-bottom:10px;
+}
+.logo-wrapper{
+    position: relative;
+    width: 360px;
+    height: 360px;
+    margin: auto;
+    margin-left: 40px;   /* is value ko badha-ghata sakte ho */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-text-circle{
+    position: absolute;
+    top: -18px;
+    left: -18px;
+    width: 396px;
+    height: 396px;
+    pointer-events: none;
+}
+
+.curve-text{
+    fill: #d9a520;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    font-family: Georgia, serif;
+}
+
+.poster-logo{
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+    border: 6px solid #f5c542;
+    box-shadow: 0 0 30px rgba(255,200,0,0.6);
+}
+.back-to-top{
+position:fixed;
+bottom:30px;
+right:30px;
+width:45px;
+height:45px;
+background:#f5c542;
+color:#000;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+font-size:22px;
+box-shadow:0 6px 18px rgba(0,0,0,0.25);
+text-decoration:none;
+z-index:999;
+transition:0.3s;
+}
+
+.back-to-top:hover{
+background:#e3b632;
+transform:translateY(-3px);
+}
+.nav-custom-wrap{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px;
+}
+
+.menu-btn{
+background:none;
+border:none;
+color:#fff;
+font-size:34px;
+line-height:1;
+padding:0;
+margin:0;
+}
+
+.nav-center-links{
+display:flex;
+align-items:center;
+gap:28px;
+margin:auto;
+}
+
+.nav-center-links .nav-link{
+color:#fff !important;
+font-weight:600;
+text-decoration:none;
+margin:0;
+}
+
+.side-menu{
+position:fixed;
+top:0;
+left:-320px;
+width:320px;
+height:100%;
+background:#1f2f6b; 
+z-index:2000;
+transition:left 0.35s ease;
+box-shadow:0 0 30px rgba(0,0,0,0.28);
+padding:0;
+overflow-y:auto;
+}
+
+.side-menu-header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:22px 24px;
+border-bottom:1px solid rgba(255,255,255,0.10);
+background:rgba(255,255,255,0.04);
+backdrop-filter:blur(8px);
+}
+
+.side-menu-header h4{
+margin:0;
+color:#fff;
+font-size:24px;
+font-weight:700;
+letter-spacing:0.5px;
+}
+
+.close-btn{
+background:none;
+border:none;
+color:#fff;
+font-size:34px;
+line-height:1;
+cursor:pointer;
+}
+
+.side-menu-links{
+padding:20px 16px;
+}
+
+.side-menu-links a{
+display:flex;
+align-items:center;
+gap:14px;
+color:#fff;
+text-decoration:none;
+padding:16px 18px;
+margin-bottom:12px;
+border-radius:14px;
+font-size:18px;
+font-weight:500;
+transition:0.3s ease;
+background:rgba(255,255,255,0.04);
+border:1px solid rgba(255,255,255,0.06);
+}
+
+.side-menu-links a i{
+font-size:20px;
+color:#f5c542;
+min-width:22px;
+}
+
+.side-menu-links a:hover{
+transform:translateX(6px);
+background:rgba(255,255,255,0.10);
+border-color:rgba(245,197,66,0.30);
+box-shadow:0 10px 22px rgba(0,0,0,0.18);
+}
+
+.side-menu-links a span{
+flex:1;
+}
+.side-menu.open{
+left:0;
+}
+.premium-hero{
+    position: relative;
+    min-height: 100vh;
+    background:
+        linear-gradient(135deg, rgba(18,22,70,0.72), rgba(88,72,140,0.45)),
+        url('img1.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.premium-hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(255,213,74,0.10), transparent 20%),
+        radial-gradient(circle at 80% 30%, rgba(255,255,255,0.08), transparent 18%);
+    pointer-events:none;
+}
+
+.premium-hero-overlay{
+    width:100%;
+    position:relative;
+    z-index:2;
+    padding:70px 0 40px;
+}
+
+.hero-content-card{
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.10);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 24px;
+    padding: 35px;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+}
+
+.premium-hero-title{
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 1.02;
+    margin: 18px 0;
+    text-transform: uppercase;
+}
+
+.premium-hero-title span{
+    color:#ffd54a;
+    text-shadow:0 0 18px rgba(255,213,74,0.35);
+}
+
+.premium-hero-subtitle{
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero-meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:18px;
+}
+
+.hero-meta span{
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.12);
+    padding: 10px 16px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.hero-highlights{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:18px;
+}
+
+.hero-highlights span{
+    background: rgba(245,197,66,0.16);
+    border: 1px solid rgba(245,197,66,0.28);
+    color:#fff;
+    padding:10px 16px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.hero-btn-group{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:15px;
+}
+
+.hero-outline-btn{
+    border:2px solid #fff;
+    color:#fff;
+    font-weight:700;
+    padding:12px 28px;
+    border-radius:10px;
+}
+
+.hero-outline-btn:hover{
+    background:#fff;
+    color:#1f2f6b;
+}
+
+.hero-logo-card{
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.10);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 28px;
+    padding: 35px 20px;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+}
+
+.hero-stats-row{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:24px;
+    margin-top:40px;
+    position:relative;
+    z-index:3;
+}
+
+.hero-stat-box{
+    background:rgba(255,255,255,0.92);
+    border:1px solid rgba(31,47,107,0.08);
+    border-radius:22px;
+    padding:28px 24px;
+    text-align:center;
+    box-shadow:0 14px 35px rgba(20, 30, 80, 0.12);
+    transition:all 0.3s ease;
+}
+
+.hero-stat-box:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(20, 30, 80, 0.18);
+}
+
+.hero-stat-icon{
+    width:68px;
+    height:68px;
+    margin:0 auto 16px;
+    border-radius:50%;
+    background:linear-gradient(135deg, #1f2f6b, #3147a8);
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+    box-shadow:0 10px 24px rgba(31,47,107,0.22);
+}
+
+.hero-stat-box h4{
+    font-size:42px;
+    font-weight:800;
+    color:#1f2f6b !important;
+    margin-bottom:8px;
+    line-height:1;
+}
+
+.hero-stat-box p{
+    margin:0;
+    font-size:17px;
+    color:#44506f;
+    font-weight:600;
+}
+
+@media (max-width: 992px){
+    .hero-stats-row{
+        grid-template-columns:1fr;
+    }
+}
+
+.hero-stat-box h4{
+font-size:34px;
+font-weight:800;
+color:#1f2f6b;
+margin-bottom:6px;
+}
+
+.hero-stat-box p{
+    margin:0;
+    font-size:15px;
+    color:#1f2f6b;   /* dark blue */
+    font-weight:600;
+}
+
+@media (max-width: 992px){
+    .premium-hero-title{
+        font-size: 52px;
+    }
+
+    .premium-hero-subtitle{
+        font-size: 22px;
+    }
+
+    .hero-stats-row{
+        grid-template-columns:1fr;
+    }
+}
+
+@media (max-width: 768px){
+    .hero-content-card{
+        padding:25px;
+    }
+
+    .premium-hero-title{
+        font-size: 40px;
+    }
+
+    .premium-hero-subtitle{
+        font-size: 18px;
+    }
+
+    .hero-meta span,
+    .hero-highlights span{
+        font-size:13px;
+    }
+}
+.hero-clean{
+    position:relative;
+    min-height:100vh;
+    background:
+        linear-gradient(135deg, rgba(34,39,88,0.72), rgba(112,95,150,0.42)),
+        url('img1.png');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    color:#fff;
+    overflow:hidden;
+}
+
+.hero-clean-overlay{
+    width:100%;
+    padding:90px 0;
+}
+
+.hero-clean-content{
+    max-width:700px;
+}
+
+.hero-clean-badge{
+    display:inline-block;
+    background:linear-gradient(90deg, #ff7a59, #b000b5);
+    color:#fff;
+    font-weight:700;
+    font-size:16px;
+    padding:12px 22px;
+    border-radius:12px;
+    margin-bottom:24px;
+    letter-spacing:0.8px;
+}
+
+.hero-clean-title{
+    font-size:76px;
+    line-height:1.02;
+    font-weight:900;
+    text-transform:uppercase;
+    margin-bottom:20px;
+}
+
+.hero-clean-title span{
+    color:#ffd54a;
+    text-shadow:0 0 16px rgba(255,213,74,0.35);
+}
+
+.hero-clean-subtitle{
+    font-size:28px;
+    font-weight:600;
+    line-height:1.5;
+    margin-bottom:20px;
+}
+
+.hero-clean-meta{
+    font-size:18px;
+    color:#f3f4f6;
+    margin-bottom:14px;
+}
+
+.hero-clean-meta .dot{
+    margin:0 12px;
+    opacity:0.8;
+}
+
+.hero-clean-info{
+    font-size:18px;
+    color:#ffffff;
+    margin-bottom:30px;
+    font-weight:500;
+}
+
+.hero-clean-buttons{
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+}
+
+.hero-main-btn{
+    background:#f5c542;
+    color:#000;
+    font-weight:800;
+    padding:14px 30px;
+    border-radius:12px;
+    font-size:20px;
+}
+
+.hero-main-btn:hover{
+    background:#e3b632;
+    color:#000;
+}
+
+.hero-second-btn{
+    border:2px solid rgba(255,255,255,0.85);
+    color:#fff;
+    font-weight:700;
+    padding:14px 28px;
+    border-radius:12px;
+    font-size:20px;
+}
+
+.hero-second-btn:hover{
+    background:#fff;
+    color:#1f2f6b;
+}
+
+.hero-clean-logo-wrap{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero-clean-logo{
+    width:340px;
+    height:340px;
+    object-fit:cover;
+    border-radius:50%;
+    border:7px solid #f5c542;
+    box-shadow:0 0 35px rgba(255,200,0,0.45);
+    background:#fff;
+}
+
+@media (max-width: 992px){
+    .hero-clean-title{
+        font-size:54px;
+    }
+
+    .hero-clean-subtitle{
+        font-size:22px;
+    }
+
+    .hero-clean-meta,
+    .hero-clean-info{
+        font-size:16px;
+    }
+
+    .hero-clean-logo{
+        width:260px;
+        height:260px;
+    }
+}
+
+@media (max-width: 768px){
+    .hero-clean-overlay{
+        padding:70px 0;
+    }
+
+    .hero-clean-title{
+        font-size:42px;
+    }
+
+    .hero-clean-subtitle{
+        font-size:18px;
+    }
+
+    .hero-clean-badge{
+        font-size:14px;
+        padding:10px 16px;
+    }
+
+    .hero-main-btn,
+    .hero-second-btn{
+        font-size:17px;
+        padding:12px 20px;
+    }
+}
+@keyframes logoBlink {
+    0%{
+        transform: scale(1);
+        box-shadow: 0 0 20px rgba(255, 200, 0, 0.45);
+    }
+    50%{
+        transform: scale(1.08);
+        box-shadow: 0 0 45px rgba(255, 200, 0, 0.95);
+    }
+    100%{
+        transform: scale(1);
+        box-shadow: 0 0 20px rgba(255, 200, 0, 0.45);
+    }
+}
+
+.blink-logo{
+    animation: logoBlink 2s infinite ease-in-out;
+}
+.speakers-section{
+  background: #e9edf7;
+  padding: 60px 20px;
+}
+
+.container{
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title{
+  text-align: center;
+  font-size: 40px;
+  font-weight: 700;
+  color: #0b2454;
+  margin-bottom: 40px;
+}
+
+.speakers-grid{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.speaker-card{
+  background: #fff;
+  border-radius: 18px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.speaker-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+.speaker-img{
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 18px;
+}
+
+.speaker-card h3{
+  font-size: 28px;
+  color: #0b2454;
+  margin-bottom: 10px;
+}
+
+.role,
+.company,
+.bio,
+.session{
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.know-more-btn{
+  display: inline-block;
+  margin-top: 15px;
+  background: #f5c542;
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.know-more-btn:hover{
+  background: #fff;
+  color: #000;
+  border: 1px solid #f5c542;
+}
+
+@media (max-width: 992px){
+  .speakers-grid{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px){
+  .speakers-grid{
+    grid-template-columns: 1fr;
+  }
+
+  .section-title{
+    font-size: 30px;
+  }
+}
+
+</style>
+
+</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<script>
+const eventDate = new Date("April 17, 2026 10:00:00").getTime();
+
+const countdown = setInterval(function () {
+    const now = new Date().getTime();
+    const distance = eventDate - now;
+
+    if (distance < 0) {
+        clearInterval(countdown);
+        document.getElementById("days").innerHTML = "00";
+        document.getElementById("hours").innerHTML = "00";
+        document.getElementById("minutes").innerHTML = "00";
+        document.getElementById("seconds").innerHTML = "00";
+        return;
+    }
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    document.getElementById("days").innerHTML = String(days).padStart(2, '0');
+    document.getElementById("hours").innerHTML = String(hours).padStart(2, '0');
+    document.getElementById("minutes").innerHTML = String(minutes).padStart(2, '0');
+    document.getElementById("seconds").innerHTML = String(seconds).padStart(2, '0');
+}, 1000);
+</script>
+
+
+<body>
+
+<!-- Navbar -->
+
+<!-- Top Header -->
+<div id="topHeader" class="top-header">
+    <div class="container header-logos">
+
+        <!-- Left Logo (BOAT) -->
+        <div class="logo-left">
+            <img src="boatlogo.png" alt="BOAT Logo">
+        </div>
+
+        <!-- Center Logo (Government of India) -->
+        <div class="logo-center">
+            <img src="govlogo1.png" alt="Government Logo">
+        </div>
+
+        <!-- Right Logo (NATS) -->
+        <div class="logo-right">
+            <img src="logo.png" alt="NATS Logo">
+        </div>
+
+    </div>
+</div>
+
+<!-- Main Navbar -->
+<nav class="navbar custom-navbar">
+    <div class="container nav-custom-wrap">
+
+        <button class="menu-btn" onclick="toggleMenu()">
+            <i class="bi bi-list"></i>
+        </button>
+
+        <div class="nav-center-links">
+            <a class="nav-link" href="#home">Home</a>
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#event">Event Details</a>
+            <a class="nav-link" href="#speakers">Speakers/Guests</a>
+            <a class="nav-link" href="#contact">Contact Us</a>
+        </div>
+
+        <a href="https://forms.gle/YOUR_GOOGLE_FORM_LINK" target="_blank" class="btn register-btn">
+            Registration
+        </a>
+    </div>
+</nav>
+
+<div id="sideMenu" class="side-menu">
+    <div class="side-menu-header">
+        <h4>Navigation</h4>
+        <button class="close-btn" onclick="toggleMenu()">&times;</button>
+    </div>
+
+    <div class="side-menu-links">
+        <a href="#home" onclick="toggleMenu()">
+            <i class="bi bi-house-door-fill"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="#about" onclick="toggleMenu()">
+            <i class="bi bi-info-circle-fill"></i>
+            <span>About</span>
+        </a>
+
+        <a href="#event" onclick="toggleMenu()">
+            <i class="bi bi-calendar-event-fill"></i>
+            <span>Event Details</span>
+        </a>
+
+        <a href="#speakers" onclick="toggleMenu()">
+            <i class="bi bi-mic-fill"></i>
+            <span>Speakers/Guests</span>
+        </a>
+
+        <a href="#contact" onclick="toggleMenu()">
+            <i class="bi bi-envelope-fill"></i>
+            <span>Contact Us</span>
+        </a>
+    </div>
+</div>
+<!-- Hero -->
+<section id="home" class="hero-clean">
+    <div class="hero-clean-overlay">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+
+                <div class="col-lg-7">
+                    <div class="hero-clean-content">
+                        <div class="hero-clean-badge">BOARD OF APPRENTICESHIP TRAINING (NR)</div>
+
+                        <h1 class="hero-clean-title">
+                            Organising <br>
+                            <span>Navchetna 1.0</span>
+                        </h1>
+
+                        <p class="hero-clean-subtitle">
+                            Empowering Youth | Connecting Industry | Building Future
+                        </p>
+
+                        <p class="hero-clean-meta">
+                            <i class="bi bi-calendar-event-fill me-2"></i>17 April 2026
+                            <span class="dot">|</span>
+                            <i class="bi bi-geo-alt-fill me-2"></i>Delhi
+                            <span class="dot">|</span>
+                            <i class="bi bi-clock-fill me-2"></i>10:00 AM – 4:00 PM
+                        </p>
+
+                        <p class="hero-clean-info">
+                            Apprentice Success Stories | Establishment Training | AEDP Scheme
+                        </p>
+
+                        <div class="hero-clean-buttons">
+                            <a href="https://forms.gle/YOUR_GOOGLE_FORM_LINK" target="_blank" class="btn hero-main-btn">
+                                Registration
+                            </a>
+
+                            <a href="#event" class="btn hero-second-btn">
+                                Explore Event
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 text-center">
+                    <div class="hero-clean-logo-wrap">
+                        <img src="namelogo.png" alt="Navchetna Logo" class="poster-logo blink-logo">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+           <div class="hero-stats-row">
+    <div class="hero-stat-box">
+        <div class="hero-stat-icon">
+            <i class="bi bi-people-fill"></i>
+        </div>
+        <h4>1200+</h4>
+        <p>Expected Participants</p>
+    </div>
+
+    <div class="hero-stat-box">
+        <div class="hero-stat-icon">
+            <i class="bi bi-building-fill"></i>
+        </div>
+        <h4>300+</h4>
+        <p>Establishments</p>
+    </div>
+
+    <div class="hero-stat-box">
+        <div class="hero-stat-icon">
+            <i class="bi bi-mic-fill"></i>
+        </div>
+        <h4>10+</h4>
+        <p>Special Speakers</p>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<section class="countdown-section">
+    <div class="countdown-container">
+        <p class="countdown-mini-title">EVENT STARTS IN</p>
+        <h2>Countdown to Navchetna 1.0</h2>
+
+        <div class="countdown-box">
+            <div class="time-card">
+                <span id="days">00</span>
+                <p>Days</p>
+            </div>
+
+            <div class="time-card">
+                <span id="hours">00</span>
+                <p>Hours</p>
+            </div>
+
+            <div class="time-card">
+                <span id="minutes">00</span>
+                <p>Minutes</p>
+            </div>
+
+            <div class="time-card">
+                <span id="seconds">00</span>
+                <p>Seconds</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- About -->
+
+<section id="about" class="section-padding bg-light">
+
+<div class="container">
+
+<div class="about-event-header">
+
+
+
+<h2 class="about-title">About the Event</h2>
+
+<div class="about-divider"></div>
+
+<p class="about-description">
+Navchetna 1.0 is a special initiative under the National Apprenticeship Training Scheme (NATS) 
+to promote apprenticeship awareness, celebrate apprentice achievements and strengthen 
+collaboration between industries and young professionals. The event will bring together 
+apprentices, establishments and stakeholders to share experiences, recognize excellence 
+and create new opportunities for skill development.
+</p>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card shadow border-0 p-4 h-100">
+<h5 class="fw-bold text-primary mb-3">
+<i class="bi bi-person-badge-fill me-2"></i>
+Apprentice Success Stories
+</h5>
+<p style="text-align:justify;">
+Selected apprentices will share their learning journey, industry exposure and career 
+growth during their apprenticeship period. This session aims to motivate students 
+and highlight the real impact of apprenticeship training.
+</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow border-0 p-4 h-100">
+<h5 class="fw-bold text-primary mb-3">
+<i class="bi bi-building-fill me-2"></i>
+Establishment Training Experience
+</h5>
+<p style="text-align:justify;">
+Participating establishments will present how they trained apprentices, what 
+training facilities were provided and how they ensured skill development and 
+industry readiness among trainees.
+</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow border-0 p-4 h-100">
+<h5 class="fw-bold text-primary mb-3">
+<i class="bi bi-lightbulb-fill me-2"></i>
+AEDP Awareness Session
+</h5>
+<p style="text-align:justify;">
+A dedicated AEDP session will be conducted to inform students and participants 
+about skill development opportunities, government initiatives and career 
+pathways through apprenticeship programs.
+</p>
+</div>
+</div>
+
+</div>
+
+
+<div class="row g-4 mt-4">
+
+<div class="col-md-6">
+<div class="card shadow border-0 p-4 h-100">
+<h5 class="fw-bold text-success mb-3">
+<i class="bi bi-award-fill me-2"></i>
+Awards & Recognition
+</h5>
+
+<ul>
+<li>Best Apprentice Award</li>
+<li>Best Establishment Training Award</li>
+<li>Recognition for outstanding contribution in apprenticeship training</li>
+</ul>
+
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card shadow border-0 p-4 h-100">
+<h5 class="fw-bold text-danger mb-3">
+<i class="bi bi-star-fill me-2"></i>
+Special Attractions
+</h5>
+
+<ul>
+<li>Participation Certificates for Students</li>
+<li>Lunch Coupon for Event Attendees</li>
+<li>Interactive Live Quiz Session</li>
+<li>Special Guest Speaker from Higher Education Department</li>
+</ul>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Event -->
+
+<section id="event" class="section-padding premium-event-section">
+    <div class="container">
+
+        <div class="premium-event-header text-center mb-5">
+            
+            <h2 class="premium-event-title">Event Details</h2>
+            <p class="premium-event-subtitle">
+                Be a part of an inspiring gathering focused on apprenticeship awareness, training excellence,
+                student engagement and recognition of outstanding achievements.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="premium-event-card">
+                    <div class="premium-icon-wrap">
+                        <i class="bi bi-calendar-event-fill"></i>
+                    </div>
+                    <h5>Event Date</h5>
+                    <p>17 April 2026</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="premium-event-card">
+                    <div class="premium-icon-wrap">
+                        <i class="bi bi-geo-alt-fill"></i>
+                    </div>
+                    <h5>Venue</h5>
+                    <p>Delhi</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="premium-event-card">
+                    <div class="premium-icon-wrap">
+                        <i class="bi bi-clock-fill"></i>
+                    </div>
+                    <h5>Time</h5>
+                    <p>10:00 AM – 4:00 PM</p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="premium-event-card wide-card">
+                    <div class="premium-icon-wrap">
+                        <i class="bi bi-building-fill"></i>
+                    </div>
+                    <h5>Organized By</h5>
+                    <p>
+                        Board of Apprenticeship Training (BOAT)<br>
+                        Ministry of Education, Government of India
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="premium-event-card wide-card">
+                    <div class="premium-icon-wrap">
+                        <i class="bi bi-people-fill"></i>
+                    </div>
+                    <h5>Who Can Attend</h5>
+                    <p>
+                        Ex-Apprentices,Current Appentices,Establishments,
+                        and Industry Representatives
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-12">
+                <div class="premium-event-card premium-highlight-card">
+                    <div class="premium-icon-wrap highlight-icon">
+                        <i class="bi bi-stars"></i>
+                    </div>
+                    <h5>Event Highlights</h5>
+                    <div class="highlight-points">
+                        <span>Apprentice Success Stories</span>
+                        <span>Establishment Training Experience</span>
+                        <span>AEDP Session</span>
+                        <span>Participation Certificates</span>
+                        <span>Lunch Coupon</span>
+                        <span>Best Apprentice Award</span>
+                        <span>Best Establishment Training Award</span>
+                        <span>Live Quiz</span>
+                        <span>Special Guest Speaker</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Speakers -->
+<section id="speakers" class="speakers-section">
+  <div class="container">
+    <h2 class="section-title">Our Speakers</h2>
+
+    <div class="speakers-grid">
+      <div class="speaker-card">
+        <img src="profile2.png" alt="Dr. Aman Verma" class="speaker-img">
+        <h3>Dr. Aman Verma</h3>
+        <p class="role">AI Research Lead</p>
+        <p class="company">XYZ Tech</p>
+        <p class="bio">Works on Generative AI and enterprise automation.</p>
+        <p class="session"><strong>Session:</strong> Future of AI in Business</p>
+        <a href="#" class="know-more-btn">Know More</a>
+      </div>
+
+      <div class="speaker-card">
+        <img src="profile2.png" alt="Ms. Priya Sharma" class="speaker-img">
+        <h3>Ms. Priya Sharma</h3>
+        <p class="role">Marketing Director</p>
+        <p class="company">ABC Solutions</p>
+        <p class="bio">Expert in digital marketing and brand strategy.</p>
+        <p class="session"><strong>Session:</strong> Marketing in the Digital Age</p>
+        <a href="#" class="know-more-btn">Know More</a>
+      </div>
+
+      <div class="speaker-card">
+        <img src="profile2.png" alt="Mr. Rajesh Gupta" class="speaker-img">
+        <h3>Mr. Rajesh Gupta</h3>
+        <p class="role">CEO</p>
+        <p class="company">Innovate Corp</p>
+        <p class="bio">Leads a tech company focused on innovation.</p>
+        <p class="session"><strong>Session:</strong> Leadership in Tech</p>
+        <a href="#" class="know-more-btn">Know More</a>
+      </div>
+
+      <div class="speaker-card">
+        <img src="profile2.png" alt="Ms. Pooja Das" class="speaker-img">
+        <h3>Ms. Pooja Das</h3>
+        <p class="role">Cybersecurity Expert</p>
+        <p class="company">SecureNet</p>
+        <p class="bio">Specializes in data protection and threat analysis.</p>
+        <p class="session"><strong>Session:</strong> Cybersecurity Trends 2024</p>
+        <a href="#" class="know-more-btn">Know More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Contact -->
+<section id="contact" class="contact-section">
+
+<div class="container">
+
+<div class="contact-header text-center mb-5">
+
+<h2 class="contact-title">Contact Us</h2>
+
+<div class="contact-divider"></div>
+
+<p class="contact-subtitle">
+For any queries regarding the event, feel free to reach out to us.
+</p>
+
+</div>
+
+<div class="row justify-content-center">
+
+<div class="col-md-3">
+<div class="contact-card h-100">
+
+<i class="bi bi-geo-alt-fill"></i>
+
+<h5>Head Office Address</h5>
+
+<p>Board of Apprenticeship Training<br>16/1-A, Lakhanpur, Kanpur, Uttar Pradesh</p>
+
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="contact-card">
+
+<i class="bi bi-telephone-fill"></i>
+
+<h5>Phone</h5>
+
+<p>+91 9696372821</p>
+
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="contact-card">
+
+<i class="bi bi-envelope-fill"></i>
+
+<h5>Email</h5>
+
+<p>nats.kanpur@gmail.com</p>
+
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="contact-card">
+
+<i class="bi bi-person-fill"></i>
+
+<h5>Managed By</h5>
+
+<p>NATS Team</p>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<a href="#topHeader" class="back-to-top">
+<i class="bi bi-arrow-up"></i>
+</a>
+<script>
+function toggleMenu() {
+    const menu = document.getElementById("sideMenu");
+    const overlay = document.getElementById("menuOverlay");
+
+    if (menu.classList.contains("open")) {
+        menu.classList.remove("open");
+        if (overlay) overlay.style.display = "none";
+    } else {
+        menu.classList.add("open");
+        if (overlay) overlay.style.display = "block";
+    }
+}
+</script>
+</body>
+</html>
